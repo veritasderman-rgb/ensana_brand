@@ -13,7 +13,7 @@ This repository is intended to be consumed by **AI design assistants** (e.g. Cla
 - Typography scale (Branding by Latinotype)
 - Imagery tonality, types and dos/don'ts
 - Tone of voice & recurring copy
-- Application templates (business cards, email signatures, brochures, web, signage)
+- Application templates (business cards, email signatures, brochures, web, signage, e-mail newsletters)
 - A YAML quick-reference block that can be dropped straight into a prompt
 
 ## How to use with Claude
