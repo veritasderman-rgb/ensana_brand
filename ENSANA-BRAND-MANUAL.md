@@ -407,13 +407,13 @@ Applies to every HTML newsletter of the Mariánské Lázně cluster – travel-a
 | Indigo 60 % tint | `#7DA4B4` | photo captions, small print, organiser notes |
 | White | `#FFFFFF` | content area, text on Indigo |
 | Beige (digital paper) | `#F5EEE1` | outer e-mail background (digital only) |
-| Warm Yellow | `#F6BA00` | secondary call-to-action button only |
+| Warm Yellow | `#F6B400` | secondary call-to-action button only (Style Guide 2019 value, as used on ensanahotels.com) |
 
 **Layout.** 640 px table layout with inline styles. Indigo header bar with the white Ensana emblem and a turquoise label "Ensana News – [topic]" → full-width hero photo → title + turquoise subtitle → sections separated by a 1 px turquoise line → closing and signature → Indigo footer with the legal entity "© [year] Léčebné lázně Mariánské Lázně a.s." and an unsubscribe line. No "If this e-mail does not display correctly, click here" line.
 
 **Typography.** `'Branding', Verdana, 'Helvetica Neue', Arial, sans-serif`; e-mail clients fall back to Verdana (also covers Cyrillic). Body 16/25 px, headings 26–32 px bold.
 
-**Images.** JPG or PNG only – never WebP (Outlook does not render it). Hero 1280 × 720 px (displayed at 640 px), section photos up to 1072 px wide, paired photos 600 × 400 px with equal aspect ratio. Use current photography (e.g. the 2025/26 J. Přerovský shoot) so façades match today's state. Every image has alt text in the edition's language. For sending, images are embedded (base64) or hosted as JPG on marienbad.com.
+**Images.** JPG or PNG only – never WebP (Outlook does not render it). Hero 1280 × 720 px (displayed at 640 px), section photos up to 1072 px wide, paired photos 600 × 400 px with equal aspect ratio. Use current photography (e.g. the 2025/26 J. Přerovský shoot) so façades match today's state. Every image has alt text in the edition's language. For sending through a mailing tool or as raw HTML, images must be hosted JPGs with absolute URLs (e.g. `marienbad.com/downloads/newsletter/<slug>/`) or uploaded into the tool – never `data:` (base64) URIs, which Outlook and webmail block. A helper file with base64-embedded images is only for opening in a browser and copy-pasting into a new Outlook message (Outlook converts the images into attachments); it is never sent as HTML.
 
 **Content rules.**
 - Hotels are always listed in the order Nové Lázně, Centrální Lázně, Hvězda, Pacifik, Butterfly, Vltava, Svoboda.
@@ -513,5 +513,6 @@ This manual was compiled from the following source material. The files themselve
 | 1.0 | 2026-04-18 | Initial Markdown consolidation from the 2018 Ensana brand assets. |
 | 1.1 | 2026-09-30 | Web addresses always written without "www." (rule added, all examples updated). |
 | 1.2 | 2026-12-07 | §7.10 E-mail newsletter rules for the Mariánské Lázně cluster (brand-only colour tokens incl. tints, layout, images, content rules). |
+| 1.2.1 | 2026-12-07 | §7.10: Warm Yellow `#F6B400`; hosted images for sending, base64 only for Outlook copy-paste. |
 
 *If you find inconsistencies between this manual and the source PDFs, the source PDFs take precedence and this manual should be corrected.*
