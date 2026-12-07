@@ -393,6 +393,35 @@ Two toolkits exist — use the correct one:
 - When the map dominates the page, use a **white background**.
 - Otherwise set the map on Turquoise or Indigo tint.
 
+### 7.10 E-mail newsletter (cluster Mariánské Lázně)
+
+Applies to every HTML newsletter of the Mariánské Lázně cluster – travel-agency / partner editions (CK) and guest editions, in CZ/EN/DE/RU.
+
+**Colours – brand palette only.** No other hex value may appear in the HTML.
+
+| Token | Hex | Use |
+|---|---|---|
+| Indigo (digital) | `#266782` | body text, headings, header and footer bars, primary button |
+| Turquoise | `#8AD8ED` | subtitles, divider lines, small text on Indigo |
+| Turquoise 20 % tint | `#E8F7FB` | info boxes ("Good to know", practical information) |
+| Indigo 60 % tint | `#7DA4B4` | photo captions, small print, organiser notes |
+| White | `#FFFFFF` | content area, text on Indigo |
+| Beige (digital paper) | `#F5EEE1` | outer e-mail background (digital only) |
+| Warm Yellow | `#F6BA00` | secondary call-to-action button only |
+
+**Layout.** 640 px table layout with inline styles. Indigo header bar with the white Ensana emblem and a turquoise label "Ensana News – [topic]" → full-width hero photo → title + turquoise subtitle → sections separated by a 1 px turquoise line → closing and signature → Indigo footer with the legal entity "© [year] Léčebné lázně Mariánské Lázně a.s." and an unsubscribe line. No "If this e-mail does not display correctly, click here" line.
+
+**Typography.** `'Branding', Verdana, 'Helvetica Neue', Arial, sans-serif`; e-mail clients fall back to Verdana (also covers Cyrillic). Body 16/25 px, headings 26–32 px bold.
+
+**Images.** JPG or PNG only – never WebP (Outlook does not render it). Hero 1280 × 720 px (displayed at 640 px), section photos up to 1072 px wide, paired photos 600 × 400 px with equal aspect ratio. Use current photography (e.g. the 2025/26 J. Přerovský shoot) so façades match today's state. Every image has alt text in the edition's language. For sending, images are embedded (base64) or hosted as JPG on marienbad.com.
+
+**Content rules.**
+- Hotels are always listed in the order Nové Lázně, Centrální Lázně, Hvězda, Pacifik, Butterfly, Vltava, Svoboda.
+- Partner (CK) editions do not link to ensanahotels.com; the only web link is the partner zone in the edition's language (`marienbad.com/introduce/cs`, `/de`, `/ru`; EN `marienbad.com/introduce`). E-mail addresses are allowed. Signature: Cluster Director of Sales and Marketing.
+- Discount codes are stated as code · % · hotels · stay period, with conditions in a "Good to know" box, and must match the current flyer.
+- Uncertain facts are left out, never highlighted as placeholders. Health claims follow the editorial health-claims standard.
+- Czech is the source language; EN, DE and RU are translated 1:1 from the approved Czech version. Package names, codes, hotel names and the legal entity name are not translated.
+
 ---
 
 ## 8. Design system quick-reference (for AI designers)
@@ -483,5 +512,6 @@ This manual was compiled from the following source material. The files themselve
 |---|---|---|
 | 1.0 | 2026-04-18 | Initial Markdown consolidation from the 2018 Ensana brand assets. |
 | 1.1 | 2026-09-30 | Web addresses always written without "www." (rule added, all examples updated). |
+| 1.2 | 2026-12-07 | §7.10 E-mail newsletter rules for the Mariánské Lázně cluster (brand-only colour tokens incl. tints, layout, images, content rules). |
 
 *If you find inconsistencies between this manual and the source PDFs, the source PDFs take precedence and this manual should be corrected.*
