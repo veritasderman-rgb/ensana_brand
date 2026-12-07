@@ -407,7 +407,7 @@ Applies to every HTML newsletter of the Mariánské Lázně cluster – travel-a
 | Indigo 60 % tint | `#7DA4B4` | photo captions, small print, organiser notes |
 | White | `#FFFFFF` | content area, text on Indigo |
 | Beige (digital paper) | `#F5EEE1` | outer e-mail background (digital only) |
-| Warm Yellow | `#F6BA00` | secondary call-to-action button only |
+| Warm Yellow | `#F6B400` | secondary call-to-action button only |
 
 **Layout.** 640 px table layout with inline styles. Indigo header bar with the white Ensana emblem and a turquoise label "Ensana News – [topic]" → full-width hero photo → title + turquoise subtitle → sections separated by a 1 px turquoise line → closing and signature → Indigo footer with the legal entity "© [year] Léčebné lázně Mariánské Lázně a.s." and an unsubscribe line. No "If this e-mail does not display correctly, click here" line.
 
